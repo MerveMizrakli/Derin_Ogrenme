@@ -1,4 +1,5 @@
 Corn Disease Prediction with Deep Learning
+
 Projenin Temel Amacı
 Tarım sektörü, küresel gıda güvenliğinin temel taşıdır; ancak bitki hastalıkları her yıl ciddi ürün kayıplarına yol açmaktadır. Bu projenin temel amacı, mısır bitkisinde sık görülen hastalıkları yapay zeka ve derin öğrenme teknikleriyle hızlı ve doğru bir şekilde tespit etmektir. 
 
